@@ -1,0 +1,101 @@
+Patient_ID,Age,Gender,Cancer_Type,Stage,Tumor_Size_cm,Treatment_Type,Smoking_Status,Family_History,Survival_Months,Outcome
+P001,65,Male,Lung,Stage III,5.0,Chemotherapy,Former Smoker,Yes,24,Deceased
+P002,71,Female,Breast,Stage IV,6.8,Targeted Therapy,Former Smoker,No,4,Remission
+P003,51,Female,Breast,Stage IV,7.3,Combined,Non-Smoker,No,11,Under Treatment
+P004,57,Male,Liver,Stage I,1.4,Immunotherapy,Non-Smoker,No,45,Remission
+P005,55,Male,Liver,Stage III,6.0,Chemotherapy,Non-Smoker,Yes,17,Deceased
+P006,58,Female,Colorectal,Stage IV,8.1,Combined,Non-Smoker,Yes,11,Under Treatment
+P007,85,Female,Lung,Stage IV,8.5,Immunotherapy,Current Smoker,Yes,15,Deceased
+P008,69,Male,Stomach,Stage IV,8.1,Surgery,Former Smoker,No,12,Remission
+P009,70,Female,Lung,Stage II,5.5,Radiation,Current Smoker,Yes,45,Remission
+P010,68,Male,Stomach,Stage I,1.4,Immunotherapy,Non-Smoker,Yes,51,Remission
+P011,47,Female,Lung,Stage III,6.0,Radiation,Former Smoker,No,38,Deceased
+P012,68,Male,Prostate,Stage II,3.7,Immunotherapy,Non-Smoker,No,26,Remission
+P013,67,Female,Stomach,Stage II,3.5,Radiation,Non-Smoker,No,9,Remission
+P014,62,Female,Breast,Stage IV,7.6,Surgery,Non-Smoker,Yes,2,Under Treatment
+P015,33,Male,Lung,Stage II,3.8,Surgery,Former Smoker,No,31,Remission
+P016,56,Male,Prostate,Stage III,3.1,Combined,Non-Smoker,No,36,Deceased
+P017,56,Male,Lung,Stage IV,8.8,Combined,Current Smoker,Yes,5,Under Treatment
+P018,70,Female,Breast,Stage III,5.6,Radiation,Non-Smoker,Yes,18,Deceased
+P019,47,Male,Lung,Stage IV,7.1,Combined,Current Smoker,Yes,2,Deceased
+P020,59,Male,Leukemia,Stage IV,6.0,Radiation,Current Smoker,No,21,Deceased
+P021,49,Male,Lung,Stage I,2.2,Combined,Current Smoker,No,53,Deceased
+P022,55,Female,Lung,Stage II,4.8,Surgery,Former Smoker,Yes,49,Remission
+P023,69,Female,Breast,Stage II,4.8,Immunotherapy,Former Smoker,No,41,Deceased
+P024,38,Female,Colorectal,Stage III,5.6,Immunotherapy,Former Smoker,No,36,Remission
+P025,58,Female,Colorectal,Stage I,1.9,Immunotherapy,Former Smoker,Yes,51,Deceased
+P026,64,Female,Lung,Stage IV,6.6,Surgery,Former Smoker,Yes,2,Under Treatment
+P027,66,Female,Leukemia,Stage II,2.7,Radiation,Non-Smoker,No,40,Remission
+P028,81,Female,Lung,Stage IV,7.4,Surgery,Current Smoker,Yes,18,Remission
+P029,53,Female,Lung,Stage II,4.6,Chemotherapy,Former Smoker,No,26,Deceased
+P030,52,Female,Liver,Stage I,1.1,Surgery,Current Smoker,Yes,44,Deceased
+P031,58,Female,Colorectal,Stage II,3.1,Immunotherapy,Non-Smoker,No,22,Under Treatment
+P032,32,Female,Lung,Stage IV,7.9,Targeted Therapy,Non-Smoker,No,18,Under Treatment
+P033,70,Female,Lung,Stage II,5.1,Targeted Therapy,Current Smoker,No,22,Remission
+P034,81,Male,Lung,Stage I,1.3,Surgery,Former Smoker,No,45,Remission
+P035,50,Female,Breast,Stage II,4.9,Targeted Therapy,Non-Smoker,No,31,Remission
+P036,59,Male,Prostate,Stage II,4.2,Immunotherapy,Former Smoker,No,45,Deceased
+P037,59,Female,Liver,Stage II,4.5,Immunotherapy,Non-Smoker,No,40,Under Treatment
+P038,72,Male,Prostate,Stage I,1.1,Combined,Non-Smoker,Yes,41,Remission
+P039,50,Female,Breast,Stage I,2.8,Targeted Therapy,Non-Smoker,No,47,Deceased
+P040,51,Male,Colorectal,Stage III,3.8,Combined,Former Smoker,Yes,9,Under Treatment
+P041,74,Male,Stomach,Stage II,3.8,Radiation,Non-Smoker,Yes,39,Under Treatment
+P042,56,Female,Colorectal,Stage III,3.8,Surgery,Former Smoker,Yes,17,Deceased
+P043,57,Male,Stomach,Stage I,1.1,Chemotherapy,Non-Smoker,No,39,Remission
+P044,53,Female,Stomach,Stage IV,7.1,Chemotherapy,Non-Smoker,No,21,Remission
+P045,73,Female,Colorectal,Stage IV,6.9,Surgery,Former Smoker,No,8,Under Treatment
+P046,82,Male,Prostate,Stage I,1.3,Targeted Therapy,Non-Smoker,No,29,Remission
+P047,74,Female,Breast,Stage III,6.4,Combined,Non-Smoker,No,22,Under Treatment
+P048,47,Male,Stomach,Stage IV,7.6,Targeted Therapy,Non-Smoker,No,10,Remission
+P049,46,Female,Breast,Stage III,7.1,Radiation,Non-Smoker,No,20,Under Treatment
+P050,70,Female,Lung,Stage III,4.2,Immunotherapy,Non-Smoker,No,16,Deceased
+P051,33,Male,Prostate,Stage IV,7.8,Immunotherapy,Non-Smoker,Yes,26,Deceased
+P052,35,Female,Breast,Stage III,5.3,Combined,Current Smoker,No,10,Remission
+P053,62,Male,Prostate,Stage IV,7.3,Targeted Therapy,Non-Smoker,Yes,12,Under Treatment
+P054,51,Male,Stomach,Stage III,5.1,Combined,Non-Smoker,Yes,28,Remission
+P055,22,Female,Breast,Stage IV,7.1,Chemotherapy,Current Smoker,No,20,Under Treatment
+P056,60,Female,Breast,Stage III,7.1,Radiation,Current Smoker,No,30,Deceased
+P057,68,Male,Prostate,Stage I,4.1,Chemotherapy,Non-Smoker,No,43,Remission
+P058,75,Male,Liver,Stage III,6.8,Surgery,Non-Smoker,No,20,Deceased
+P059,62,Male,Colorectal,Stage II,2.4,Surgery,Former Smoker,No,52,Remission
+P060,47,Male,Prostate,Stage II,3.8,Chemotherapy,Former Smoker,Yes,46,Under Treatment
+P061,56,Female,Lung,Stage I,1.0,Chemotherapy,Non-Smoker,No,41,Remission
+P062,54,Male,Prostate,Stage II,3.4,Surgery,Non-Smoker,No,25,Under Treatment
+P063,54,Female,Breast,Stage III,3.3,Combined,Former Smoker,No,27,Under Treatment
+P064,62,Male,Colorectal,Stage IV,6.2,Surgery,Current Smoker,Yes,2,Under Treatment
+P065,47,Female,Liver,Stage IV,7.0,Immunotherapy,Former Smoker,No,7,Deceased
+P066,85,Male,Stomach,Stage III,4.6,Surgery,Non-Smoker,No,20,Under Treatment
+P067,58,Male,Lung,Stage I,2.1,Combined,Former Smoker,No,59,Remission
+P068,57,Female,Stomach,Stage IV,7.4,Targeted Therapy,Current Smoker,Yes,2,Under Treatment
+P069,81,Female,Leukemia,Stage IV,7.3,Chemotherapy,Former Smoker,No,19,Under Treatment
+P070,48,Male,Lung,Stage I,2.2,Surgery,Current Smoker,Yes,65,Remission
+P071,49,Female,Breast,Stage II,3.8,Chemotherapy,Former Smoker,No,42,Remission
+P072,44,Male,Breast,Stage I,4.4,Radiation,Non-Smoker,No,41,Remission
+P073,51,Female,Leukemia,Stage IV,6.2,Combined,Non-Smoker,No,15,Deceased
+P074,67,Male,Liver,Stage IV,7.7,Immunotherapy,Non-Smoker,No,30,Deceased
+P075,49,Female,Colorectal,Stage II,1.6,Surgery,Non-Smoker,No,44,Deceased
+P076,29,Male,Prostate,Stage I,2.2,Chemotherapy,Non-Smoker,No,53,Remission
+P077,68,Male,Colorectal,Stage III,6.6,Surgery,Non-Smoker,No,26,Remission
+P078,62,Male,Liver,Stage II,6.1,Targeted Therapy,Former Smoker,No,26,Remission
+P079,76,Male,Stomach,Stage II,4.8,Radiation,Former Smoker,No,34,Remission
+P080,62,Female,Colorectal,Stage IV,7.7,Combined,Non-Smoker,Yes,2,Deceased
+P081,73,Male,Prostate,Stage II,4.5,Surgery,Non-Smoker,No,26,Deceased
+P082,56,Female,Liver,Stage IV,6.2,Radiation,Former Smoker,No,2,Remission
+P083,64,Female,Lung,Stage I,3.3,Immunotherapy,Current Smoker,No,35,Remission
+P084,41,Male,Colorectal,Stage I,1.8,Surgery,Former Smoker,No,51,Under Treatment
+P085,46,Male,Lung,Stage I,1.3,Surgery,Former Smoker,No,45,Remission
+P086,43,Male,Leukemia,Stage II,2.9,Radiation,Non-Smoker,No,19,Remission
+P087,85,Female,Breast,Stage I,0.9,Combined,Current Smoker,No,32,Remission
+P088,85,Female,Stomach,Stage I,0.6,Combined,Former Smoker,No,40,Deceased
+P089,56,Male,Liver,Stage I,2.0,Radiation,Former Smoker,No,56,Under Treatment
+P090,33,Female,Colorectal,Stage I,2.8,Combined,Current Smoker,No,38,Remission
+P091,36,Female,Breast,Stage IV,9.2,Targeted Therapy,Non-Smoker,Yes,23,Under Treatment
+P092,35,Male,Prostate,Stage II,1.7,Immunotherapy,Non-Smoker,No,52,Under Treatment
+P093,57,Female,Breast,Stage I,2.3,Chemotherapy,Non-Smoker,Yes,69,Remission
+P094,66,Female,Breast,Stage IV,6.1,Targeted Therapy,Non-Smoker,No,11,Remission
+P095,56,Female,Colorectal,Stage II,3.1,Immunotherapy,Non-Smoker,Yes,38,Remission
+P096,70,Male,Prostate,Stage I,1.8,Immunotherapy,Current Smoker,No,56,Remission
+P097,60,Male,Leukemia,Stage I,1.2,Targeted Therapy,Current Smoker,No,50,Remission
+P098,63,Male,Leukemia,Stage III,5.7,Surgery,Non-Smoker,No,23,Remission
+P099,85,Male,Liver,Stage II,3.7,Chemotherapy,Former Smoker,No,25,Under Treatment
+P100,34,Male,Prostate,Stage II,4.8,Surgery,Non-Smoker,No,30,Remission
